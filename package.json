@@ -1,0 +1,50 @@
+{
+  "name": "global-bible-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "windows": "npx @react-native-community/cli run-windows",
+    "typecheck": "tsc --noEmit",
+    "test:windows": "jest --config jest.config.windows.js"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "expo": "~50.0.0",
+    "expo-status-bar": "~1.11.1",
+    "react": "19.1.1",
+    "react-native": "0.82.0",
+    "react-native-tts": "^4.1.1",
+    "react-native-windows": "^0.82.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/runtime": "^7.26.0",
+    "@react-native-community/cli": "^20.0.2",
+    "@react-native-community/cli-platform-android": "^20.0.2",
+    "@react-native-community/cli-platform-ios": "^20.0.2",
+    "@react-native-windows/cli": "^0.82.0",
+    "@react-native/babel-preset": "0.82.0",
+    "@react-native/eslint-config": "0.82.0",
+    "@react-native/metro-config": "0.82.0",
+    "@react-native/typescript-config": "0.82.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.1.2",
+    "@types/react-test-renderer": "^19.0.0",
+    "typescript": "^5.8.3",
+    "@rnx-kit/jest-preset": "^0.1.17"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "react-native-windows": {
+    "init-windows": {
+      "name": "GlobalBibleApp",
+      "namespace": "GlobalBibleApp",
+      "template": "cpp-app"
+    }
+  }
+}

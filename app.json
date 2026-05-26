@@ -1,0 +1,22 @@
+{
+  "name": "GlobalBibleApp",
+  "slug": "global-bible-app",
+  "version": "1.0.0",
+  "sdkVersion": "50.0.0",
+  "android": {
+    "package": "com.jedidiaholudiran.globalbibleapp",
+    "adaptiveIcon": {
+      "foregroundImage": "./assets/adaptive-icon.png",
+      "backgroundColor": "#ffffff"
+    }
+  },
+  "ios": {
+    "bundleIdentifier": "com.jedidiaholudiran.globalbibleapp",
+    "supportsTablet": true
+  },
+  "extra": {
+    "eas": {
+      "projectId": "e5f5d391-0b00-4807-bf3d-aa1f9d1a8caf"
+    }
+  }
+}
